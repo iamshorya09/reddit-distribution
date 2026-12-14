@@ -1,0 +1,9 @@
+requests
+python-dotenv
+praw
+anthropic
+sentence-transformers
+scikit-learn
+gspread
+google-auth
+pyyaml

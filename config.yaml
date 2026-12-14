@@ -1,0 +1,65 @@
+banned_from_posting: []
+subreddits: []
+lookback_days: 7
+competitors:
+  - Chargebee
+  - Stripe Billing
+  - Orb
+  - Zuora
+  - Maxio
+  - Recurly
+  - Metronome
+  - Togai
+relevance_keywords:
+  - billing
+  - usage-based billing
+  - revenue recognition
+  - deferred revenue
+  - accounts receivable
+  - invoicing
+  - quote-to-cash
+  - ASC 606
+  - dunning
+  - proration
+  - subscription billing
+  - metering
+  - metered billing
+  - pricing model
+  - collections
+  - MRR
+  - ARR
+  - month-end close
+  - contract amendment
+  - multi-currency billing
+  - CPQ
+  - billing system
+relevance_floor: 4
+scoring_weights:
+  topical_relevance: 0.30
+  discussion_volume: 0.15
+  intent_quality: 0.25
+  engagement: 0.15
+  competitor_discussion: 0.15
+intent_weights:
+  comparison: 1.0
+  pain_point: 1.0
+  recommendation_request: 0.8
+  complaint: 0.7
+  feature_request: 0.6
+  question: 0.5
+  other: 0.2
+draft_threshold: 8
+comment_targets:
+  max_age_days: 10
+  require_visible_traction: true
+  require_good_caliber_room: true
+max_drafts_per_run: 5
+hygiene:
+  weekly_engagement_cap: 5
+  promo_ratio_ceiling: 0.25
+  cooldown_days: 7
+posting_log_file: "posting-log.md"
+apify:
+  max_items_total: 400
+disclosure_text: "Add your accurate affiliation here"
+account_note: "Check community permissions before use"
